@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.env
+*.db
+bot/data/*.u8
+bot/data/*.txt
+bot/data/*.tsv
+.pytest_cache/
+.ruff_cache/

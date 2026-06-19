@@ -1,0 +1,26 @@
+[project]
+name = "hsk-bot"
+version = "0.1.0"
+description = "Telegram bot for learning Chinese up to HSK 3-4 (English UI)"
+requires-python = ">=3.12"
+dependencies = [
+    "aiogram>=3.0",
+    "pypinyin",
+    "jieba",
+    "pydantic>=2",
+    "pydantic-settings",
+    "edge-tts",
+    "SQLAlchemy>=2",
+    "aiosqlite",
+    "APScheduler",
+    "anthropic",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio", "ruff"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
