@@ -12,6 +12,7 @@ class Settings(BaseSettings):
     db_url: str = "sqlite+aiosqlite:///hsk.db"
     anthropic_api_key: str = ""
     enrich_model: str = "claude-haiku-4-5-20251001"  # cheap model, facts fed in
+    enrich_rate_delay: float = 1.0  # seconds to pause between enrichment API calls
 
     # data files
     cedict_path: str = "bot/data/cedict.u8"
